@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+myenv/
+.venv/
+venv/
+ENV/
+env/
+
+# Python environment and package manager
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Local config files
+.env
+.env.local
+.env.*.local
+
+# Streamlit session state and temp files
+.streamlit/
+
+# Qdrant embedded store data
+/data/qdrant_local/
+/qdrant_local/
+
+# Application data
+/data/uploads/
+/data/ingested.json
+
+# macOS files
+.DS_Store
+
+# Logs and runtime files
+*.log
+*.sqlite3
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*~
